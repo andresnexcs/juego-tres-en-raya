@@ -1,0 +1,39 @@
+DIAGRAMA DE FLUJO - JUEGO TRES EN RAYA
+
+INICIO
+   |
+Mostrar tablero
+   |
+Solicitar casilla al jugador
+   |
+¿La entrada es válida?
+   | NO
+   └──── Volver a solicitar casilla
+   |
+   SÍ
+   |
+Colocar X u O
+   |
+¿Hay ganador?
+   | SÍ
+   └──── Mostrar ganador
+   |
+   NO
+   |
+¿El tablero está lleno?
+   | SÍ
+   └──── Mostrar empate
+   |
+   NO
+   |
+Cambiar jugador
+   |
+Volver a mostrar tablero
+   |
+¿Desean jugar otra partida?
+   | SÍ
+   └──── Reiniciar juego
+   |
+   NO
+   |
+FIN
