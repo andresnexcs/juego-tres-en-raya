@@ -1,0 +1,28 @@
+PROYECTO DE DESARROLLO DE SOFTWARE
+
+Nombre: Juego Tres en Raya
+Lenguaje: Python
+Herramienta: Visual Studio Code
+
+1. OBJETIVO
+Desarrollar un juego de Tres en Raya para dos jugadores,
+utilizando el lenguaje de programación Python.
+
+2. DESCRIPCIÓN
+El juego permite que dos jugadores participen por turnos,
+utilizando los símbolos X y O en un tablero de 3x3.
+
+3. FUNCIONAMIENTO
+El programa muestra el tablero, solicita una casilla,
+valida la jugada y comprueba si existe un ganador
+o si la partida terminó en empate.
+
+4. HERRAMIENTAS
+- Python
+- Visual Studio Code
+- GitHub
+
+5. CONCLUSIÓN
+El desarrollo de este proyecto permitió aplicar
+conceptos de programación como variables, funciones,
+condicionales, ciclos y validación de datos.
